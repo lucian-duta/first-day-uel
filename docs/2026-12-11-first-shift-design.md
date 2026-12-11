@@ -1,6 +1,6 @@
 # First shift: design
 
-Status: rebuilt on 11 December 2026 after feedback. All four incidents are in `preview/` in the same format and need trying on real phones and with students. The original game is still at the root. See the README for the final list of tasks.
+Status: rebuilt on 11 December 2026 after feedback. All four incidents share the same format and need trying on real phones and with students. The original game is under the git tag `original-game`. See the README for the final list of tasks.
 
 ## Why
 The session teaches BTEC and T Level computing students the security measures a university takes. The first version cast them as a student under attack. Its password game was confusing (good choices still cracked) and most other parts were tap-the-answer screens.
@@ -32,4 +32,4 @@ Students have just joined UEL's cyber security team. Pairs share one phone and w
 - **One shared phone, no roles: chosen.** Simplest to run.
 
 ## How
-Static site, no server. Ordinary page elements, with no canvas or sound. Replaces the seven current parts once the preview is approved.
+Static site, no server. Ordinary page elements, with no canvas or sound. Replaces the original seven-part game.

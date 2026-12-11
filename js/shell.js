@@ -1,6 +1,6 @@
 // Shared by every incident: the phone, the work screen, scored decisions, debriefs and saved progress.
-import { icon } from '../js/icons.js';
-import { skyline } from '../js/art.js';
+import { icon } from './icons.js';
+import { skyline } from './art.js';
 import { EACH } from './content.js';
 export { icon };
 export const phone = document.getElementById('phone');

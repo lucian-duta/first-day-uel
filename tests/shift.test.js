@@ -1,7 +1,7 @@
 // Checks the new game's content and rules, so wording can be edited safely.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as c from '../preview/content.js';
+import * as c from '../js/content.js';
 
 test('every decision has one right answer, a reason for each option, and the longest option is never the right one', () => {
   for (const [id, qs] of Object.entries(c.QUESTIONS)) {

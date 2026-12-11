@@ -1,4 +1,4 @@
-/* The work screens. Cards, reports and colours come from ../css/style.css. */
+/* The work screens. Cards, reports and colours come from style.css. */
 #phone.ingame { background: #101d23; } #phone.ingame .view.page { padding: 16px 14px 20px; z-index: 0; }
 #phone.ingame .bar { background: #16272f; border-color: #2a4650; padding: 12px 14px calc(14px + env(safe-area-inset-bottom)); gap: 10px; }
 .page h1 { font-size: 23px; } .page .ask { color: #b4c8ce; font-size: 15px; line-height: 1.4; } .nb { white-space: nowrap; }
