@@ -86,12 +86,12 @@ export const allOpen = () => Object.fromEntries(RULES.map(r => [r.id, true]));
 export const wrongRules = set => RULES.filter(r => set[r.id] !== r.good);
 
 /* ========== 4. Data breach ========== */
-// [square brackets] mark personal data.
+// [square brackets] mark personal data. kinds: what each bracket is, in order. stamp: shown when the file is done.
 export const DOCS = [
-  { file: 'practice.txt', lines: ['Room is booked for:', '[Ana Silva]', 'Projector needed'], end: 'A name points straight at a person, so it is personal data.' },
-  { file: 'exam-results.csv', lines: ['Module: Networks', 'Pass mark: 40', '[Aisha Khan] got [72%]', 'ID number [u2600143]', 'Exam date: 12 May'], end: "A name, an ID number and one person's mark. The pass mark and the date aren't about anybody in particular." },
-  { file: 'cafe-menu.docx', lines: ['Jacket potato £4.20', 'Soup of the day £3', 'Open 8am to 4pm', 'Closed on Sundays'], end: 'Nothing here is about a person. It was stolen, but nobody is at risk from it.' },
-  { file: 'support-notes.docx', lines: ['Meeting room 3, 2pm', '[Leo Martins]', '[has epilepsy]', 'Call [07700 900123]', 'Bring exam timetable'], end: 'Health details are special category data. UK GDPR gives them extra protection, so this is the most serious file.' },
+  { file: 'practice.txt', lines: ['Room is booked for:', '[Ana Silva]', 'Projector needed'], kinds: ['Name'], stamp: 'Personal data', end: 'A name points straight at a person, so it is personal data.' },
+  { file: 'exam-results.csv', lines: ['Module: Networks', 'Pass mark: 40', '[Aisha Khan] got [72%]', 'ID number [u2600143]', 'Exam date: 12 May'], kinds: ['Name', 'Exam mark', 'ID number'], stamp: 'Personal data', end: "A name, an ID number and one person's mark. The pass mark and the date aren't about anybody in particular." },
+  { file: 'cafe-menu.docx', lines: ['Jacket potato £4.20', 'Soup of the day £3', 'Open 8am to 4pm', 'Closed on Sundays'], kinds: [], stamp: 'No personal data', end: 'Nothing here is about a person. It was stolen, but nobody is at risk from it.' },
+  { file: 'support-notes.docx', lines: ['Meeting room 3, 2pm', '[Leo Martins]', '[has epilepsy]', 'Call [07700 900123]', 'Bring exam timetable'], kinds: ['Name', 'Health', 'Phone number'], stamp: 'Special category', end: 'Health details are special category data. UK GDPR gives them extra protection, so this is the most serious file.' },
 ];
 export const REPORT = [['what', 'What happened?'], ['who', 'Whose data is it?'], ['when', 'When did we find out?'], ['done', 'What have we done so far?']];
 export const FACTS = [

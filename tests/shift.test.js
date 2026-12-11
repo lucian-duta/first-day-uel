@@ -40,3 +40,6 @@ test('the DPO report has one fact for each question, and a reason to leave out t
   for (const [id] of c.REPORT) assert.equal(c.FACTS.filter(f => f[0] === id).length, 1, id);
   assert.ok(c.FACTS.every(f => f[0] || f[2]));
 });
+test('every piece of personal data in the files says what kind it is', () => {
+  for (const x of c.DOCS) { assert.equal((x.lines.join(' ').match(/\[/g) || []).length, x.kinds.length, x.file); assert.ok(x.stamp, x.file); }
+});
