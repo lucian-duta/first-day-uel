@@ -19,7 +19,7 @@ function report() {
     ${missed.length ? `<div><h2 style="margin:20px 0 11px">Decisions to go over</h2>${missed.map(m => `<div class="term"><h3>${m.q}</h3><p><b>${m.right}.</b> ${m.why}</p></div>`).join('')}</div>` : ''}
     <div><h2 style="margin:20px 0 11px">The measures you used</h2><div class="list">${MEASURES.map(([t, k, id]) => `<div class="measure"><b>${t}</b><span class="tag">${k}</span><small>${r(id).line || 'Not played'}</small></div>`).join('')}</div></div>
     <div class="say"><h2 class="sub">Talk about it</h2><ol class="todo" style="margin-bottom:0"><li><span>Which mistake today would have hurt real people the most?</span></li><li><span>If a university could only afford one of these measures, which should it keep?</span></li></ol></div>
-    <p class="small soft">This is a training simulation. The people, files, figures and attacks are made up. Mandatory MFA, the data protection policy and reporting to the DPO are real UEL rules. The monitoring and firewall screens are invented, and don't show what UEL really uses.</p>
+    <p class="small soft">This is a simulation of common security practice in large organisations. It contains no real people, data or internal procedures.</p>
   </main><footer class="bar"><button class="btn alt" id="again">Start a new shift</button></footer>`);
   const b = phone.querySelector('#again'); let sure = false; b.onclick = () => { if (sure) { reset(); go(-1); } else { sure = true; b.textContent = 'Tap again to clear your results'; } };
 }

@@ -17,6 +17,6 @@ A 20-minute phone game for pairs of BTEC and T Level students. It's their first 
 - **On the day:** use the link above. `npm start` on a laptop can't serve 60 phones reliably.
 - Progress stays on each phone and nothing is sent anywhere. There is no sound.
 
-The people, files, figures and attacks are made up, and the monitoring and firewall screens don't show what UEL really uses. It isn't official UEL guidance.
+It's a simulation of common security practice in large organisations. It contains no real people, data or internal procedures, and isn't official UEL guidance.
 
 An earlier version of the game is saved under the git tag `original-game`.
